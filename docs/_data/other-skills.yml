@@ -1,7 +1,0 @@
-- name: Engineering Leadership
-  percentage: 95
-  color: info
-
-- name: Platform Engineering
-  percentage: 90
-  color: success
