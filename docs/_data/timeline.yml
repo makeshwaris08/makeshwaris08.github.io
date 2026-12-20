@@ -1,17 +1,20 @@
-- title: Student, Harvard CS
-  from: 2014
-  to: 2018
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-               sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-               Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-               nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-               reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+- title: Senior Vice President, Software Engineering · JPMorganChase
+  from: 2020
+  to: 2026
+  description: Application owner and engineering lead for the firm-wide technology product catalog.
+               Grew the team from 2 to 10 engineers across Plano and India.
 
-- title: Software Engineer, Google, UK
-  from: 2018
-  to: present
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-               sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-               Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-               nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-               reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+- title: Engineering · Capital One
+  from: 2014
+  to: 2020
+  description: Built the multi-factor authentication challenge framework.
+
+- title: Java Development and Delivery Management · Mphasis, IGATE / Patni Computer Systems
+  from: 2002
+  to: 2014
+  description: Java development and delivery management in Chennai, India.
+
+- title: B.Tech, Electronics and Communication Engineering · Pondicherry Engineering College
+  from: 1998
+  to: 2002
+  description: Foundation in electronics, communication systems and programming.
